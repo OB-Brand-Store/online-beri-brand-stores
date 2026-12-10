@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10T05:04:24.497Z",
+  "siteConfig": {
+    "companyLogo": "",
+    "amazonLogo": "",
+    "introKicker": "Official Brand Store Showcase",
+    "introTagline": "Crafting High-Converting Flagship Storefronts",
+    "nav1": "Brand Stores",
+    "nav2": "Architecture",
+    "nav3": "Contact",
+    "navCtaText": "WhatsApp",
+    "navCtaUrl": "https://wa.me/919509073221?text=Hi%20Online%20Beri%2C%20I%20would%20like%20to%20build%20an%20Amazon%20Brand%20Store.",
+    "heroMain": "BRAND STORES",
+    "heroAccent": "PORTFOLIO",
+    "heroByLabel": "Crafted & Managed By",
+    "heroDesc": "Flagship Amazon Brand Storefronts designed for global conversion and memorable brand storytelling. Tap any brand card below to visit the live Amazon store.",
+    "heroBtnText": "Explore Brand Stores ↓",
+    "storesHeading": "Featured Amazon Brand Stores",
+    "storesSub": "Select a category or tap any storefront card to open the live brand experience.",
+    "searchPlaceholder": "Search brand store...",
+    "categories": [
+      "Wellness & Natural",
+      "Fashion & Lifestyle",
+      "Food & Gourmet",
+      "Tech & Everyday",
+      "Kids & Play"
+    ],
+    "showPillars": true,
+    "pillarsHeading": "Built for International Conversion",
+    "pillarsSub": "Why global D2C & enterprise brands partner with Online Beri for Amazon Brand Store architecture.",
+    "pillars": [
+      {
+        "icon": "✨",
+        "title": "D2C Editorial Aesthetics",
+        "desc": "Cohesive typography, high-impact hero hooks, and custom category navigation that elevates brand perception."
+      },
+      {
+        "icon": "📱",
+        "title": "Mobile-First Shoppability",
+        "desc": "Engineered for thumb-friendly mobile browsing with crisp lifestyle tiles and effortless product discovery."
+      },
+      {
+        "icon": "🌐",
+        "title": "Ad-Free Brand Equity",
+        "desc": "Sends Sponsored Brands and external social traffic into an exclusive brand world free of competitor ads."
+      }
+    ],
+    "showCta": true,
+    "ctaHeading": "To Get a Similar Experience for Your Brand Store",
+    "ctaDesc": "Connect directly with Online Beri — Ecommerce Expert to design a flagship Amazon Brand Store for your brand.",
+    "ctaBtnText": "WhatsApp: +91 9509073221",
+    "ctaUrl": "https://wa.me/919509073221?text=Hi%20Online%20Beri%2C%20I%20saw%20your%20Amazon%20Brand%20Store%20Portfolio%20and%20would%20like%20to%20discuss%20a%20project.",
+    "websiteBtnText": "Visit Our Website ↗",
+    "websiteUrl": "https://onlineberi.com",
+    "footerText": "© 2026 ONLINE BERI — Ecommerce Expert",
+    "brandFont": "'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif",
+    "brandSize": 22,
+    "displayFont": "'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif",
+    "bodyFont": "'Plus Jakarta Sans', 'Inter', system-ui, sans-serif",
+    "colRed": "#c81d25",
+    "colSlate": "#3d5059",
+    "colBg": "#090e12",
+    "colSurface": "#111920",
+    "colOrange": "#ff9900",
+    "fxIntro": true,
+    "fxCursor": true,
+    "fxParticles": true,
+    "fxScroll": true
+  },
+  "brandStores": [
+    {
+      "id": "fufufrog",
+      "name": "Fufufrog",
+      "category": "Kids & Play",
+      "tagline": "Playful character-led kids & lifestyle storefront",
+      "url": "",
+      "customImage": "",
+      "wide": true,
+      "scene": "frog"
+    },
+    {
+      "id": "master-brownsmith",
+      "name": "Master Brownsmith",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Heritage leathercraft & tailored menswear showcase",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "leather"
+    },
+    {
+      "id": "tasty-gold-oils",
+      "name": "Tasty Gold Oils",
+      "category": "Food & Gourmet",
+      "tagline": "Pure golden culinary oils & gourmet kitchen story",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "oils"
+    },
+    {
+      "id": "sashaa-styles",
+      "name": "Sashaa Styles",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Modern apparel lookbook & runway editorial grid",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "fashion"
+    },
+    {
+      "id": "pure-myst",
+      "name": "Pure Myst",
+      "category": "Wellness & Natural",
+      "tagline": "Botanical skincare serums & sensory spa storytelling",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "skincare"
+    },
+    {
+      "id": "kidocent",
+      "name": "Kidocent",
+      "category": "Kids & Play",
+      "tagline": "Imaginative kids essentials & parent-first discovery",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "kids"
+    },
+    {
+      "id": "popzy",
+      "name": "Popzy",
+      "category": "Kids & Play",
+      "tagline": "Vibrant high-energy studio storefront & playful pods",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "pop"
+    },
+    {
+      "id": "kislay-naturals",
+      "name": "Kislay Naturals",
+      "category": "Wellness & Natural",
+      "tagline": "Organic apothecary purity & natural wellness rituals",
+      "url": "",
+      "customImage": "",
+      "wide": true,
+      "scene": "naturals"
+    },
+    {
+      "id": "apus",
+      "name": "Apus",
+      "category": "Tech & Everyday",
+      "tagline": "Precision architectural hardware & smart everyday goods",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "apus"
+    },
+    {
+      "id": "ratnotech",
+      "name": "Ratnotech",
+      "category": "Tech & Everyday",
+      "tagline": "Spec-driven consumer electronics & sleek dark UI",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "tech"
+    },
+    {
+      "id": "parentium",
+      "name": "Parentium",
+      "category": "Wellness & Natural",
+      "tagline": "Gentle family care storefront & trust-led navigation",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "family"
+    },
+    {
+      "id": "meena-elements",
+      "name": "Meena Elements",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Artisanal craft elements & warm metallic elegance",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "elements"
+    },
+    {
+      "id": "spasht",
+      "name": "Spasht",
+      "category": "Wellness & Natural",
+      "tagline": "Crystal-clear purity & transparent product architecture",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "prism"
+    },
+    {
+      "id": "nihar-lifestyle",
+      "name": "Nihar Lifestyle",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Contemporary living ecosystem & architectural ceramics",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "lifestyle"
+    }
+  ]
+}
