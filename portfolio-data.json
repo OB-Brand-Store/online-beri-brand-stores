@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T08:45:00.000Z",
+  "updatedAt": "2026-12-12T09:25:09.124Z",
   "siteConfig": {
     "companyLogo": "",
     "amazonLogo": "",
@@ -67,19 +67,145 @@
     "fxScroll": true
   },
   "brandStores": [
-    { "id": "fufufrog", "name": "Fufufrog", "category": "Kids & Play", "tagline": "Playful character-led kids & lifestyle storefront", "url": "", "customImage": "", "wide": true, "scene": "frog" },
-    { "id": "master-brownsmith", "name": "Master Brownsmith", "category": "Fashion & Lifestyle", "tagline": "Heritage leathercraft & tailored menswear showcase", "url": "", "customImage": "", "wide": false, "scene": "leather" },
-    { "id": "tasty-gold-oils", "name": "Tasty Gold Oils", "category": "Food & Gourmet", "tagline": "Pure golden culinary oils & gourmet kitchen story", "url": "", "customImage": "", "wide": false, "scene": "oils" },
-    { "id": "sashaa-styles", "name": "Sashaa Styles", "category": "Fashion & Lifestyle", "tagline": "Modern apparel lookbook & runway editorial grid", "url": "", "customImage": "", "wide": false, "scene": "fashion" },
-    { "id": "pure-myst", "name": "Pure Myst", "category": "Wellness & Natural", "tagline": "Botanical skincare serums & sensory spa storytelling", "url": "", "customImage": "", "wide": false, "scene": "skincare" },
-    { "id": "kidocent", "name": "Kidocent", "category": "Kids & Play", "tagline": "Imaginative kids essentials & parent-first discovery", "url": "", "customImage": "", "wide": false, "scene": "kids" },
-    { "id": "popzy", "name": "Popzy", "category": "Kids & Play", "tagline": "Vibrant high-energy studio storefront & playful pods", "url": "", "customImage": "", "wide": false, "scene": "pop" },
-    { "id": "kislay-naturals", "name": "Kislay Naturals", "category": "Wellness & Natural", "tagline": "Organic apothecary purity & natural wellness rituals", "url": "", "customImage": "", "wide": true, "scene": "naturals" },
-    { "id": "apus", "name": "Apus", "category": "Tech & Everyday", "tagline": "Precision architectural hardware & smart everyday goods", "url": "", "customImage": "", "wide": false, "scene": "apus" },
-    { "id": "ratnotech", "name": "Ratnotech", "category": "Tech & Everyday", "tagline": "Spec-driven consumer electronics & sleek dark UI", "url": "", "customImage": "", "wide": false, "scene": "tech" },
-    { "id": "parentium", "name": "Parentium", "category": "Wellness & Natural", "tagline": "Gentle family care storefront & trust-led navigation", "url": "", "customImage": "", "wide": false, "scene": "family" },
-    { "id": "meena-elements", "name": "Meena Elements", "category": "Fashion & Lifestyle", "tagline": "Artisanal craft elements & warm metallic elegance", "url": "", "customImage": "", "wide": false, "scene": "elements" },
-    { "id": "spasht", "name": "Spasht", "category": "Wellness & Natural", "tagline": "Crystal-clear purity & transparent product architecture", "url": "", "customImage": "", "wide": false, "scene": "prism" },
-    { "id": "nihar-lifestyle", "name": "Nihar Lifestyle", "category": "Fashion & Lifestyle", "tagline": "Contemporary living ecosystem & architectural ceramics", "url": "", "customImage": "", "wide": false, "scene": "lifestyle" }
+    {
+      "id": "fufufrog",
+      "name": "Fufufrog",
+      "category": "Kids & Play",
+      "tagline": "Playful character-led kids & lifestyle storefront",
+      "url": "",
+      "customImage": "",
+      "wide": true,
+      "scene": "frog"
+    },
+    {
+      "id": "master-brownsmith",
+      "name": "Master Brownsmith",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Heritage leathercraft & tailored menswear showcase",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "leather"
+    },
+    {
+      "id": "tasty-gold-oils",
+      "name": "Tasty Gold Oils",
+      "category": "Food & Gourmet",
+      "tagline": "Pure golden culinary oils & gourmet kitchen story",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "oils"
+    },
+    {
+      "id": "sashaa-styles",
+      "name": "Sashaa Styles",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Modern apparel lookbook & runway editorial grid",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "fashion"
+    },
+    {
+      "id": "pure-myst",
+      "name": "Pure Myst",
+      "category": "Wellness & Natural",
+      "tagline": "Botanical skincare serums & sensory spa storytelling",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "skincare"
+    },
+    {
+      "id": "kidocent",
+      "name": "Kidocent",
+      "category": "Kids & Play",
+      "tagline": "Imaginative kids essentials & parent-first discovery",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "kids"
+    },
+    {
+      "id": "popzy",
+      "name": "Popzy",
+      "category": "Kids & Play",
+      "tagline": "Vibrant high-energy studio storefront & playful pods",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "pop"
+    },
+    {
+      "id": "kislay-naturals",
+      "name": "Kislay Naturals",
+      "category": "Wellness & Natural",
+      "tagline": "Organic apothecary purity & natural wellness rituals",
+      "url": "",
+      "customImage": "",
+      "wide": true,
+      "scene": "naturals"
+    },
+    {
+      "id": "apus",
+      "name": "Apus",
+      "category": "Tech & Everyday",
+      "tagline": "Precision architectural hardware & smart everyday goods",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "apus"
+    },
+    {
+      "id": "ratnotech",
+      "name": "Ratnotech",
+      "category": "Tech & Everyday",
+      "tagline": "Spec-driven consumer electronics & sleek dark UI",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "tech"
+    },
+    {
+      "id": "parentium",
+      "name": "Parentium",
+      "category": "Wellness & Natural",
+      "tagline": "Gentle family care storefront & trust-led navigation",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "family"
+    },
+    {
+      "id": "meena-elements",
+      "name": "Meena Elements",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Artisanal craft elements & warm metallic elegance",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "elements"
+    },
+    {
+      "id": "spasht",
+      "name": "Spasht",
+      "category": "Wellness & Natural",
+      "tagline": "Crystal-clear purity & transparent product architecture",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "prism"
+    },
+    {
+      "id": "nihar-lifestyle",
+      "name": "Nihar Lifestyle",
+      "category": "Fashion & Lifestyle",
+      "tagline": "Contemporary living ecosystem & architectural ceramics",
+      "url": "",
+      "customImage": "",
+      "wide": false,
+      "scene": "lifestyle"
+    }
   ]
 }
