@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T10:42:24.071Z",
+  "updatedAt": "2026-12-15T10:50:04.096Z",
   "siteConfig": {
     "companyLogo": "",
     "amazonLogo": "",
@@ -14,7 +14,7 @@
     "heroMain": "BRAND STORES",
     "heroAccent": "PORTFOLIO",
     "heroByLabel": "Crafted & Managed By",
-    "heroDesc": "Flagship Amazon Brand Storefronts designed for global conversion and memorable brand storytelling. Tap any brand card below to visit the live Amazon store.",
+    "heroDesc": "See how successful brands showcase their products on Amazon. Click on any brand below to visit its Amazon Store.",
     "heroBtnText": "Explore Brand Stores ↓",
     "storesHeading": "Featured Amazon Brand Stores",
     "storesSub": "Select a category or tap any storefront card to open the live brand experience.",
@@ -32,18 +32,18 @@
     "pillars": [
       {
         "icon": "✨",
-        "title": "D2C Editorial Aesthetics",
-        "desc": "Cohesive typography, high-impact hero hooks, and custom category navigation that elevates brand perception."
+        "title": " Clean & Modern Brand Design",
+        "desc": "Matching fonts, attractive main banners, and easy product categories that make your brand look professional and attractive."
       },
       {
         "icon": "📱",
-        "title": "Mobile-First Shoppability",
-        "desc": "Engineered for thumb-friendly mobile browsing with crisp lifestyle tiles and effortless product discovery."
+        "title": "Easy Shopping on Mobile Phones",
+        "desc": "Designed for easy shopping on mobile phones, with clear product images and simple product categories to help customers find what they need."
       },
       {
         "icon": "🌐",
-        "title": "Ad-Free Brand Equity",
-        "desc": "Sends Sponsored Brands and external social traffic into an exclusive brand world free of competitor ads."
+        "title": "Your Brand, Without Other Brands' Ads",
+        "desc": "Bring customers from Amazon ads and social media to your own Brand Store, where they can see your products without competitor ads."
       }
     ],
     "showCta": true,
